@@ -1,0 +1,14 @@
+matric_no,full_name,email,department,programme,level,course_codes
+90000000301,Emeka Okafor,eokafor@example.edu,Computer Science,BSc Computer Science,300,CSC301|CSC323
+90000000302,Fatima Bello,fbello@example.edu,Computer Science,BSc Computer Science,200,CSC201|CSC214
+90000000303,Chidi Nwosu,cnwosu@example.edu,Software Engineering,BSc Software Engineering,300,SEN311|SEN323
+90000000304,Amara Eze,aeze@example.edu,Software Engineering,BSc Software Engineering,200,SEN201|SEN212
+90000000305,Tunde Adeleke,tadeleke@example.edu,Computer Science,BSc Computer Science,400,CSC401|CSC412
+90000000306,Ngozi Obi,nobi@example.edu,Mass Communications,BSc Mass Communications,300,MAS301|MAS302
+90000000307,Seun Adeyemi,sadeyemi@example.edu,Mass Communications,BSc Mass Communications,200,MAS201|MAS202
+90000000308,Kelechi Ibe,kibe@example.edu,Computer Science,BSc Computer Science,100,CSC101|CSC112
+90000000309,Blessing Okoro,bokoro@example.edu,Software Engineering,BSc Software Engineering,400,SEN401|SEN421
+90000000310,Musa Aliyu,maliyu@example.edu,Mass Communications,BSc Mass Communications,100,MAS101|MAS102
+90000000311,Zara Ahmed,zahmed@example.edu,Economics,BSc Economics,100,ECO101|ECO112
+90000000312,Kofi Mensah,kmensah@example.edu,Economics,BSc Economics,200,ECO201|ECO222
+90000000313,Chisom Eze,ceze@example.edu,Economics,BSc Economics,300,ECO312|ECO327

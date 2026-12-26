@@ -1,0 +1,6 @@
+bcrypt
+streamlit==1.69.0
+psycopg2-binary
+pandas
+fpdf2
+python-dotenv

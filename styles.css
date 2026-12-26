@@ -1,0 +1,264 @@
+/* ============================================================
+   SIDEBAR — cherry background, cream text
+   ============================================================ */
+[data-testid="stSidebar"] { background-color: #4D0909; }
+[data-testid="stSidebar"] * { color: #FFFCF6 !important; }
+[data-testid="stSidebar"] hr { border-color: rgba(255,252,246,0.15); }
+[data-testid="stSidebar"] button {
+    background-color: transparent !important;
+    border: 1.5px solid rgba(255,252,246,0.3) !important;
+    color: #FFFCF6 !important;
+    border-radius: 8px !important;
+}
+[data-testid="stSidebar"] button:hover {
+    border-color: #FFFCF6 !important;
+    background-color: rgba(255,252,246,0.1) !important;
+}
+
+/* ============================================================
+   FORM INPUTS — cream background, dark text
+   ============================================================ */
+input, textarea, [data-baseweb="input"] input,
+[data-baseweb="textarea"] textarea {
+    background-color: #FFFCF6 !important;
+    color: #1a1a1a !important;
+    border: 1.5px solid #4D0909 !important;
+    border-radius: 8px !important;
+}
+[data-baseweb="select"] > div {
+    background-color: #FFFCF6 !important;
+    color: #1a1a1a !important;
+    border: 1.5px solid #4D0909 !important;
+    border-radius: 8px !important;
+}
+[data-baseweb="select"] span,
+[data-baseweb="select"] div {
+    color: #1a1a1a !important;
+}
+
+/* Dropdown options list */
+[data-baseweb="popover"] li,
+[data-baseweb="menu"] li {
+    background-color: #FFFCF6 !important;
+    color: #1a1a1a !important;
+}
+[data-baseweb="popover"] li:hover,
+[data-baseweb="menu"] li:hover {
+    background-color: rgba(77,9,9,0.1) !important;
+}
+
+/* Form field labels */
+label[data-testid="stWidgetLabel"] p,
+.stTextInput label p,
+.stSelectbox label p,
+.stTextArea label p {
+    color: #1a1a1a !important;
+    font-weight: 500 !important;
+}
+
+/* ============================================================
+   MAIN AREA — cream background, dark text
+   ============================================================ */
+.stApp > div { background-color: #FFFCF6 !important; }
+.stMainBlockContainer { background-color: #FFFCF6 !important; }
+section[data-testid="stMain"] { background-color: #FFFCF6 !important; }
+
+.stMainBlockContainer .stMarkdown p,
+.stMainBlockContainer .stMarkdown h1,
+.stMainBlockContainer .stMarkdown h2,
+.stMainBlockContainer .stMarkdown h3 {
+    color: #1a1a1a !important;
+}
+.stMainBlockContainer .stCaption p { color: #888 !important; }
+.stMainBlockContainer a { color: #4D0909 !important; }
+
+/* ============================================================
+   ALERTS — st.warning / st.error / st.info / st.success
+   ============================================================ */
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div {
+    color: #1a1a1a !important;
+}
+
+/* ============================================================
+   WELCOME BANNER — cream text on cherry
+   ============================================================ */
+.stMainBlockContainer .welcome-banner h2 { color: #FFFCF6 !important; }
+.stMainBlockContainer .welcome-banner p { color: rgba(255,252,246,0.7) !important; }
+.welcome-banner {
+    background-color: #4D0909;
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+}
+
+/* ============================================================
+   FORCE PASSWORD CHANGE PAGE
+   ============================================================ */
+.force-pw-box {
+    background-color: #4D0909;
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    color: #FFFCF6;
+}
+.force-pw-box h2 { color: #FFFCF6 !important; }
+.force-pw-box p  { color: rgba(255,252,246,0.85) !important; }
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.stMainBlockContainer button[kind="secondary"] {
+    min-height: 160px !important;
+    border: 2px solid #4D0909 !important;
+    border-radius: 14px !important;
+    font-size: 28px !important;
+    font-weight: bold !important;
+    white-space: pre-wrap !important;
+    color: #4D0909 !important;
+    background-color: #FFFCF6 !important;
+}
+.stMainBlockContainer button[kind="secondary"]:hover {
+    background-color: #4D0909 !important;
+    color: #FFFCF6 !important;
+}
+.stMainBlockContainer button:not([kind="secondary"]) {
+    border: 1.5px solid #4D0909 !important;
+    border-radius: 8px !important;
+    color: #4D0909 !important;
+    background-color: transparent !important;
+    min-height: 0px !important;
+    padding: 8px 16px !important;
+}
+.stMainBlockContainer button:not([kind="secondary"]):hover {
+    background-color: #4D0909 !important;
+    color: #FFFCF6 !important;
+}
+
+/* ============================================================
+   DATAFRAME / TABLE
+   ============================================================ */
+[data-testid="stDataFrame"] {
+    border: 1.5px solid #4D0909 !important;
+    border-radius: 8px !important;
+}
+
+/* Toolbar (hover icons) */
+[data-testid="stElementToolbar"] {
+    background-color: #FFFCF6 !important;
+    border: 1px solid #4D0909 !important;
+    border-radius: 8px !important;
+}
+[data-testid="stElementToolbar"] button {
+    background-color: transparent !important;
+    color: #4D0909 !important;
+}
+[data-testid="stElementToolbar"] button:hover {
+    background-color: rgba(77, 9, 9, 0.1) !important;
+}
+[data-testid="stElementToolbar"] svg {
+    fill: #4D0909 !important;
+}
+
+/* Tooltips */
+[data-testid="stTooltipContent"],
+div[role="tooltip"] {
+    background-color: #1a1a1a !important;
+    color: #FFFCF6 !important;
+    border-radius: 6px !important;
+}
+
+/* ============================================================
+   FILE UPLOADER
+   ============================================================ */
+[data-testid="stFileUploader"] {
+    background-color: #FFFCF6 !important;
+    border: 1.5px solid #4D0909 !important;
+    border-radius: 8px !important;
+}
+[data-testid="stFileUploader"] > div {
+    background-color: #FFFCF6 !important;
+}
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #FFFCF6 !important;
+    border: 1.5px dashed #4D0909 !important;
+    border-radius: 8px !important;
+}
+[data-testid="stFileUploaderDropzone"] * {
+    color: #1a1a1a !important;
+}
+[data-testid="stFileUploaderFile"] {
+    background-color: #FFFCF6 !important;
+    border: 1px solid #4D0909 !important;
+    border-radius: 8px !important;
+}
+[data-testid="stFileUploaderFile"] * {
+    color: #1a1a1a !important;
+}
+
+/* ============================================================
+   TABS
+   ============================================================ */
+[data-testid="stTabs"] [role="tablist"] {
+    background-color: #FFFCF6 !important;
+    border-bottom: 2px solid #4D0909 !important;
+}
+[data-testid="stTabs"] button[role="tab"] {
+    background-color: transparent !important;
+    color: #4D0909 !important;
+    border: none !important;
+    min-height: 0px !important;
+    padding: 8px 16px !important;
+}
+[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+    border-bottom: 2px solid #4D0909 !important;
+    font-weight: bold !important;
+    color: #4D0909 !important;
+}
+[data-testid="stTabs"] button[role="tab"]:hover {
+    background-color: rgba(77,9,9,0.08) !important;
+    color: #4D0909 !important;
+}
+
+/* ============================================================
+   EXPANDER
+   ============================================================ */
+[data-testid="stExpander"] {
+    background-color: #FFFCF6 !important;
+    border: 1.5px solid #4D0909 !important;
+    border-radius: 8px !important;
+}
+[data-testid="stExpander"] summary {
+    background-color: #4D0909 !important;
+    border-radius: 6px !important;
+    color: #FFFCF6 !important;
+}
+[data-testid="stExpander"] summary * {
+    color: #FFFCF6 !important;
+}
+[data-testid="stExpander"] > div > div {
+    background-color: #FFFCF6 !important;
+}
+
+/* ============================================================
+   PAGE TITLES & HEADINGS — force dark text
+   ============================================================ */
+h1, h2, h3, h4, h5, h6 {
+    color: #1a1a1a !important;
+}
+[data-testid="stHeading"],
+[data-testid="stHeading"] * {
+    color: #1a1a1a !important;
+}
+.stApp h1, .stApp h2, .stApp h3,
+.stApp h4, .stApp h5, .stApp h6 {
+    color: #1a1a1a !important;
+}
+
+/* st.title() and st.subheader() */
+[data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3 {
+    color: #1a1a1a !important;
+}
